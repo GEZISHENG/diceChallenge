@@ -1,2 +1,2 @@
-# diceChallenge
-diceChallege
+# dice-challenge
+dice challenge
